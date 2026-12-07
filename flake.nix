@@ -32,6 +32,8 @@
           cargoLock = {
             lockFile = ./Cargo.lock;
           };
+
+          buildInputs = [ pkgs.sqlite ];
         };
       overlay = final: prev: {
         noematic = mkNoematic final;
