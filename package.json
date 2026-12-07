@@ -9,23 +9,16 @@
   },
   "scripts": {
     "check": "tsc",
-    "lint": "eslint extension",
     "fmt": "prettier --write extension tests",
     "pretest": "make install",
     "test": "playwright test",
     "clean": "make clean"
   },
   "devDependencies": {
-    "@eslint/js": "^10.0.1",
     "@playwright/test": "1.61.1",
     "@types/chrome": "^0.3.7",
     "@types/node": "^26.6.6",
-    "eslint": "^10.15.0",
-    "globals": "^17.14.0",
     "prettier": "^3.10.1",
     "typescript": "^7.0.2"
-  },
-  "overrides": {
-    "minimatch": "^11.0.5"
   }
 }
